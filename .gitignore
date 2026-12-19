@@ -1,0 +1,13 @@
+# macOS system files
+.DS_Store
+
+# Database credentials
+config.php
+.env
+
+# Log files
+*.log
+
+# IDE settings
+.vscode/
+.idea/
